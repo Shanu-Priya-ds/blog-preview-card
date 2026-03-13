@@ -13,7 +13,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
  
 ## Overview
 
-This project is to design a staic & responsive UI for the QR code component using HTML & custom CSS.
+This project is to design a staic & responsive UI for the Blog preview code using HTML & custom CSS.
 
 ### Links
 
